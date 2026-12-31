@@ -35,7 +35,7 @@ A credit default swap calculator built on the ISDA Standard CDS Model. It covers
 **[iHaveAnnuities](https://jimzucker.github.io/iHaveAnnuities/about.html)** &nbsp; `Dart` `Flutter web`<br>
 Tracks index-linked annuities with caps, floors, buffers, and barriers. Portfolio data stays in your browser. [Try it live](https://jimzucker.github.io/iHaveAnnuities/).
 
-**[Hitchhiker's Guide to Job Searches](https://github.com/jimzucker/hitchhikers-guide-jobsearch)** &nbsp; `Guide`<br>
+**[Hitchhiker's Guide to Job Searches](https://jimzucker.github.io/hitchhikers-guide-jobsearch/)** &nbsp; `Guide`<br>
 A practical system for getting past ATS filters and being found by recruiters.
 
 ## <img src="assets/work.svg" width="26" height="26" align="absmiddle" alt=""> Professional Background
