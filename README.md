@@ -29,7 +29,7 @@ A free Claude Code skill that builds a data pipeline, checks that no records are
 **[iInteract](https://apps.apple.com/app/id363448448)** &nbsp; `Swift` `iOS` `Mac`<br>
 A free communication board for children and adults who need help being heard: tap a picture and it speaks the word. On the App Store since 2010, now in English, Spanish, and Mandarin.
 
-**[iCDS](https://github.com/jimzucker/iCDS)** &nbsp; `iOS` `Android` `Flutter` `C`<br>
+**[iCDS](https://jimzucker.github.io/iCDS/)** &nbsp; `iOS` `Android` `Flutter` `C`<br>
 A credit default swap calculator built on the ISDA Standard CDS Model. It covers six regional contracts and reprices as you change the inputs.
 
 **[iHaveAnnuities](https://github.com/jimzucker/iHaveAnnuities)** &nbsp; `Dart` `Flutter web`<br>
