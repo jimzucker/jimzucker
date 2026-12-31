@@ -20,11 +20,11 @@ Directed the 9/11 emergency response, mobilizing 2,000 soldiers.
 
 ## <img src="assets/projects.svg" width="26" height="26" align="absmiddle" alt=""> Featured Projects
 
-**[Scalable Flink Skill](https://github.com/jimzucker/scalable-flink-skill)** &nbsp; `Claude Code` `Flink` `Kafka`<br>
-A free Claude Code skill that builds a data pipeline, checks that no records are lost, then measures whether it scales. In its published run, each doubling of cores returned about 2× the throughput.
-
 **[Flink Training](https://github.com/jimzucker/flink-training)** &nbsp; `Java` `Flink` `Kafka` `Grafana`<br>
 Turns a stream of block trades into live positions and market value. It recovers from a worker killed mid-run with its totals still reconciled, and the whole demo runs on one laptop.
+
+**[Scalable Flink Skill](https://github.com/jimzucker/scalable-flink-skill)** &nbsp; `Claude Code` `Flink` `Kafka`<br>
+A free Claude Code skill that builds a data pipeline, checks that no records are lost, then measures whether it scales. In its published run, each doubling of cores returned about 2× the throughput.
 
 **[iInteract](https://apps.apple.com/app/id363448448)** &nbsp; `Swift` `iOS` `Mac`<br>
 A free communication board for children and adults who need help being heard: tap a picture and it speaks the word. On the App Store since 2010, now in English, Spanish, and Mandarin.
@@ -34,9 +34,6 @@ A credit default swap calculator built on the ISDA Standard CDS Model. It covers
 
 **[iHaveAnnuities](https://github.com/jimzucker/iHaveAnnuities)** &nbsp; `Dart` `Flutter web`<br>
 Tracks index-linked annuities with caps, floors, buffers, and barriers. Portfolio data stays in your browser. [Try it live](https://jimzucker.github.io/iHaveAnnuities/).
-
-**[Claude Code Stats](https://github.com/jimzucker/claude-code-stats)** &nbsp; `Python` `Claude Code`<br>
-Shows what a repo took to build with Claude Code: tokens, active hours, and the equivalent API cost, read from transcripts already on your disk.
 
 **[Hitchhiker's Guide to Job Searches](https://github.com/jimzucker/hitchhikers-guide-jobsearch)** &nbsp; `Guide`<br>
 A practical system for getting past ATS filters and being found by recruiters.
