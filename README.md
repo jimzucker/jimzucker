@@ -32,7 +32,7 @@ A free communication board for children and adults who need help being heard: ta
 **[iCDS](https://apps.apple.com/app/id344971069)** &nbsp; `iOS` `Android` `Flutter` `C`<br>
 A credit default swap calculator built on the ISDA Standard CDS Model. It covers six regional contracts and reprices as you change the inputs.
 
-**[iHaveAnnuities](https://github.com/jimzucker/iHaveAnnuities)** &nbsp; `Dart` `Flutter web`<br>
+**[iHaveAnnuities](https://jimzucker.github.io/iHaveAnnuities/about.html)** &nbsp; `Dart` `Flutter web`<br>
 Tracks index-linked annuities with caps, floors, buffers, and barriers. Portfolio data stays in your browser. [Try it live](https://jimzucker.github.io/iHaveAnnuities/).
 
 **[Hitchhiker's Guide to Job Searches](https://github.com/jimzucker/hitchhikers-guide-jobsearch)** &nbsp; `Guide`<br>
